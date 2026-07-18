@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://qasimairconditioning.com/sitemap.xml
+Sitemap: https://qasim-air-conditioning.vercel.app/sitemap.xml
